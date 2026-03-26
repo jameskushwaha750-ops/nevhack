@@ -1,0 +1,8 @@
+{
+    "name": "javagoat/telegram-bot",
+    "description": "PHP Telegram Earning Bot",
+    "type": "project",
+    "require": {
+        "php": ">=8.0"
+    }
+}
